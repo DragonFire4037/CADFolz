@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Introduction to Source Control and Git</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: #f7f9fc;
+            color: #222;
+        }
+
+        header {
+            background: #1f2937;
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.25rem 3rem;
+        }
+
+        section {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+        }
+
+        h1, h2, h3 {
+            margin-top: 0;
+        }
+
+        code, pre {
+            background: #111827;
+            color: #e5e7eb;
+            border-radius: 8px;
+        }
+
+        code {
+            padding: 0.15rem 0.35rem;
+        }
+
+        pre {
+            padding: 1rem;
+            overflow-x: auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        ul {
+            padding-left: 1.25rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Source Control & Git</h1>
+        <p>A beginner-friendly guide to version control and Git fundamentals</p>
+    </header>
+
+    <main>
+        <section id="what-is-version-control">
+            <h2>What is Version Control?</h2>
+            <p>
+                Version control is a system that tracks changes to files over time. It allows you to
+                record modifications, review history, and revert to earlier versions when something
+                goes wrong. Instead of saving files like <code>project_final_v2_really_final.zip</code>,
+                version control keeps a clean and reliable history for you automatically.
+            </p>
+            <p>
+                It is especially useful when multiple people collaborate on the same project, because
+                it helps merge changes and prevents accidental overwrites.
+            </p>
+        </section>
+
+        <section id="why-important">
+            <h2>Why is Version Control Important?</h2>
+            <ul>
+                <li>Tracks every change with history</li>
+                <li>Lets you roll back mistakes</li>
+                <li>Supports collaboration with teams</li>
+                <li>Provides backups of your work</li>
+                <li>Enables experimentation without risk</li>
+            </ul>
+        </section>
+
+        <section id="what-is-git">
+            <h2>What is Git?</h2>
+            <p>
+                Git is a distributed version control system created by Linus Torvalds. It is fast,
+                reliable, and widely used for software development and many other types of projects.
+            </p>
+            <p>
+                "Distributed" means every developer has a full copy of the repository and its
+                history locally, making Git powerful even without an internet connection.
+            </p>
+        </section>
+
+        <section id="core-concepts">
+            <h2>Basic Git Concepts</h2>
+
+            <h3>Repository</h3>
+            <p>
+                A repository (or "repo") is a project folder tracked by Git. It contains your files
+                and the complete history of changes.
+            </p>
+
+            <h3>Commit</h3>
+            <p>
+                A commit is a snapshot of your project at a specific moment in time. Each commit has
+                a message describing what changed.
+            </p>
+
+            <h3>Branch</h3>
+            <p>
+                Branches allow you to work on features or experiments separately from the main code
+                base. You can merge them later when they are ready.
+            </p>
+
+            <h3>Merge</h3>
+            <p>
+                Merging combines changes from one branch into another, bringing your work together
+                safely.
+            </p>
+        </section>
+
+        <section id="basic-commands">
+            <h2>Common Git Commands</h2>
+            <pre><code>git init          # Create a new repository
+git clone URL     # Copy an existing repository
+git add .         # Stage changes
+git commit -m "message"  # Save a snapshot
+git branch        # List branches
+git checkout name # Switch branches
+git merge name    # Merge a branch</code></pre>
+        </section>
+
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>
+                Git helps you manage changes, collaborate safely, and maintain a reliable history of
+                your work. Learning the basics of repositories, commits, and branches will give you
+                the foundation you need to use Git effectively in any project.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created as an educational introduction to Git and version control.</p>
+    </footer>
+</body>
+</html>
